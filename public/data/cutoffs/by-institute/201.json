@@ -1,0 +1,19 @@
+[
+  { "y": 2024, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 3201, "cr": 3450 },
+  { "y": 2023, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 3100, "cr": 3350 },
+  { "y": 2022, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 3000, "cr": 3280 },
+  { "y": 2021, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 2900, "cr": 3180 },
+  { "y": 2020, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 2850, "cr": 3100 },
+  { "y": 2019, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 2700, "cr": 2950 },
+  { "y": 2024, "r": 6, "prog": "ece", "progName": "Electronics and Communication Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 5101, "cr": 5800 },
+  { "y": 2023, "r": 6, "prog": "ece", "progName": "Electronics and Communication Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 4900, "cr": 5600 },
+  { "y": 2022, "r": 6, "prog": "ece", "progName": "Electronics and Communication Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 4800, "cr": 5500 },
+  { "y": 2021, "r": 6, "prog": "ece", "progName": "Electronics and Communication Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 4700, "cr": 5400 },
+  { "y": 2024, "r": 6, "prog": "ee", "progName": "Electrical Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 9501, "cr": 10200 },
+  { "y": 2023, "r": 6, "prog": "ee", "progName": "Electrical Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 9200, "cr": 9900 },
+  { "y": 2024, "r": 6, "prog": "me", "progName": "Mechanical Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 12501, "cr": 13500 },
+  { "y": 2023, "r": 6, "prog": "me", "progName": "Mechanical Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 12000, "cr": 12900 },
+  { "y": 2024, "r": 6, "prog": "ce", "progName": "Civil Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 20001, "cr": 21500 },
+  { "y": 2024, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "HS", "seat": "OPEN", "gen": "GN", "or": 1200, "cr": 1500 },
+  { "y": 2024, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "OS", "seat": "OPEN", "gen": "GN", "or": 3800, "cr": 4200 }
+]

@@ -1,0 +1,16 @@
+[
+  { "y": 2024, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 1, "cr": 155 },
+  { "y": 2023, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 1, "cr": 148 },
+  { "y": 2022, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 1, "cr": 152 },
+  { "y": 2021, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 1, "cr": 160 },
+  { "y": 2020, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 1, "cr": 142 },
+  { "y": 2019, "r": 6, "prog": "cse", "progName": "Computer Science and Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 1, "cr": 135 },
+  { "y": 2024, "r": 6, "prog": "ee", "progName": "Electrical Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 156, "cr": 512 },
+  { "y": 2023, "r": 6, "prog": "ee", "progName": "Electrical Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 149, "cr": 490 },
+  { "y": 2022, "r": 6, "prog": "ee", "progName": "Electrical Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 153, "cr": 505 },
+  { "y": 2021, "r": 6, "prog": "ee", "progName": "Electrical Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 161, "cr": 520 },
+  { "y": 2024, "r": 6, "prog": "me", "progName": "Mechanical Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 1051, "cr": 1240 },
+  { "y": 2023, "r": 6, "prog": "me", "progName": "Mechanical Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 1000, "cr": 1190 },
+  { "y": 2024, "r": 6, "prog": "ce", "progName": "Civil Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 1500, "cr": 2200 },
+  { "y": 2023, "r": 6, "prog": "ce", "progName": "Civil Engineering", "quota": "AI", "seat": "OPEN", "gen": "GN", "or": 1450, "cr": 2100 }
+]
