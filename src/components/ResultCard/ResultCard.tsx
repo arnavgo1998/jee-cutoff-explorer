@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useQueryStore } from '../../store/queryStore';
 import { classificationConfig } from '../../utils/classify';
-import { formatRank, formatLPA, formatFees } from '../../utils/indianFormat';
+import { formatRank } from '../../utils/indianFormat';
 import { getNirfData } from '../../utils/nirfData';
 import type { RankResult } from '../../types';
 

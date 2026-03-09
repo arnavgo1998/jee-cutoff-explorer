@@ -40,8 +40,8 @@ export async function queryRank(
   seatType: string,
   quota: string,
   gender: string,
-  year: number,
-  round: number,
+  _year: number,
+  _round: number,
   index: AppIndex
 ): Promise<RankResult[]> {
   const latestYear = index.latestYear ?? Math.max(...index.years);
